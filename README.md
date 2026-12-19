@@ -3,6 +3,8 @@
 Weft は、Rust と GPUI で開発した Windows 向けの日本語 Git クライアントです。
 コミット履歴や差分の確認、変更のステージング、コミットなどを画面上で行えます。
 
+![Weft の履歴画面](docs/images/history.png)
+
 使い方は [Weft ユーザーガイド](docs/README.md) をご覧ください。
 
 ## ビルドと実行
